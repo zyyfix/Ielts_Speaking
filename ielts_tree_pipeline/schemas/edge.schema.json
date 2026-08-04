@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["edge_id", "canonical_question_id", "relation_type", "confidence", "review_status"],
+  "properties": {
+    "edge_id": {"type": "string"},
+    "canonical_question_id": {"type": "string"},
+    "relation_type": {"type": "string"},
+    "confidence": {"type": ["number", "string"]},
+    "review_status": {"type": "string"}
+  }
+}

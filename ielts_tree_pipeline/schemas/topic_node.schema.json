@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["node_id", "key", "level", "canonical_question_count"],
+  "properties": {
+    "node_id": {"type": "string"},
+    "key": {"type": "string"},
+    "label_zh": {"type": "string"},
+    "label_en": {"type": "string"},
+    "level": {"type": "integer"},
+    "parent_id": {"type": "string"},
+    "canonical_question_count": {"type": "integer"}
+  }
+}

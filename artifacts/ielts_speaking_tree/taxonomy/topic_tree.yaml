@@ -1,0 +1,353 @@
+nodes:
+- node_id: TOPIC_L1_3b5d67fbfe
+  key: self_and_growth
+  label_zh: 自我与成长
+  label_en: Self and Growth
+  level: 1
+  parent_id: ''
+  definition: Questions about self and growth.
+  include_rules: '[]'
+  exclude_rules: '[]'
+  aliases: '[]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_cdb238507d
+  key: personal_identity
+  label_zh: Personal Identity
+  label_en: Personal Identity
+  level: 2
+  parent_id: TOPIC_L1_3b5d67fbfe
+  definition: Questions about personal identity.
+  include_rules: '["name", "personality", "habit", "memory", "childhood"]'
+  exclude_rules: '[]'
+  aliases: '["name", "personality", "habit", "memory", "childhood"]'
+  representative_question_ids: '["CQ_00c2b5d89c7b", "CQ_01fb3195a68e", "CQ_0263a9d48170",
+    "CQ_0ee414c8ba2d", "CQ_12a19d112cae"]'
+  canonical_question_count: 120
+- node_id: TOPIC_L2_72621bef38
+  key: personal_development
+  label_zh: Personal Development
+  label_en: Personal Development
+  level: 2
+  parent_id: TOPIC_L1_3b5d67fbfe
+  definition: Questions about personal development.
+  include_rules: '["change", "goal", "success", "challenge", "skill"]'
+  exclude_rules: '[]'
+  aliases: '["change", "goal", "success", "challenge", "skill"]'
+  representative_question_ids: '["CQ_4f38edc62753", "CQ_beb55b1b59ac", "CQ_d24ce9752895",
+    "CQ_f16a4d182048"]'
+  canonical_question_count: 4
+- node_id: TOPIC_L1_9f02674ef9
+  key: family_and_relationships
+  label_zh: 家庭与关系
+  label_en: Family and Relationships
+  level: 1
+  parent_id: ''
+  definition: Questions about family and relationships.
+  include_rules: '[]'
+  exclude_rules: '[]'
+  aliases: '[]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_c33f059b0c
+  key: family
+  label_zh: Family
+  label_en: Family
+  level: 2
+  parent_id: TOPIC_L1_9f02674ef9
+  definition: Questions about family.
+  include_rules: '["family", "parent", "child", "relative", "home"]'
+  exclude_rules: '[]'
+  aliases: '["family", "parent", "child", "relative", "home"]'
+  representative_question_ids: '["CQ_62e09825d95b", "CQ_94905ebd7f0d"]'
+  canonical_question_count: 2
+- node_id: TOPIC_L2_3d9209c459
+  key: friends
+  label_zh: Friends
+  label_en: Friends
+  level: 2
+  parent_id: TOPIC_L1_9f02674ef9
+  definition: Questions about friends.
+  include_rules: '["friend", "friendship", "classmate", "colleague"]'
+  exclude_rules: '[]'
+  aliases: '["friend", "friendship", "classmate", "colleague"]'
+  representative_question_ids: '["CQ_8c737f82cffa"]'
+  canonical_question_count: 1
+- node_id: TOPIC_L2_f517615e2c
+  key: social_relationships
+  label_zh: Social Relationships
+  label_en: Social Relationships
+  level: 2
+  parent_id: TOPIC_L1_9f02674ef9
+  definition: Questions about social relationships.
+  include_rules: '["people", "person", "stranger", "neighbour"]'
+  exclude_rules: '[]'
+  aliases: '["people", "person", "stranger", "neighbour"]'
+  representative_question_ids: '["CQ_340feeb2422e", "CQ_7eac0225e532", "CQ_870da51769c3",
+    "CQ_9490789a2f53", "CQ_a28d93f35b7b"]'
+  canonical_question_count: 8
+- node_id: TOPIC_L1_5a0ea11d26
+  key: education_and_work
+  label_zh: 学习与工作
+  label_en: Education and Work
+  level: 1
+  parent_id: ''
+  definition: Questions about education and work.
+  include_rules: '[]'
+  exclude_rules: '[]'
+  aliases: '[]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_885534c19d
+  key: study
+  label_zh: Study
+  label_en: Study
+  level: 2
+  parent_id: TOPIC_L1_5a0ea11d26
+  definition: Questions about study.
+  include_rules: '["study", "school", "university", "subject", "exam"]'
+  exclude_rules: '[]'
+  aliases: '["study", "school", "university", "subject", "exam"]'
+  representative_question_ids: '["CQ_1a5b757a5db3", "CQ_bcb0d63d6dc6", "CQ_d0e93cc1e74b"]'
+  canonical_question_count: 3
+- node_id: TOPIC_L2_e274eeff76
+  key: work
+  label_zh: Work
+  label_en: Work
+  level: 2
+  parent_id: TOPIC_L1_5a0ea11d26
+  definition: Questions about work.
+  include_rules: '["work", "job", "career", "company", "office"]'
+  exclude_rules: '[]'
+  aliases: '["work", "job", "career", "company", "office"]'
+  representative_question_ids: '["CQ_aadff902d678", "CQ_c4d8dee9bffa", "CQ_dfc1da62300e",
+    "CQ_e23e63478857", "CQ_f13b942e8d20"]'
+  canonical_question_count: 6
+- node_id: TOPIC_L2_26ddec3567
+  key: skills_learning
+  label_zh: Skills Learning
+  label_en: Skills Learning
+  level: 2
+  parent_id: TOPIC_L1_5a0ea11d26
+  definition: Questions about skills learning.
+  include_rules: '["learn", "teacher", "training", "course"]'
+  exclude_rules: '[]'
+  aliases: '["learn", "teacher", "training", "course"]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L1_70bdff0da4
+  key: interests_and_lifestyle
+  label_zh: 兴趣与生活方式
+  label_en: Interests and Lifestyle
+  level: 1
+  parent_id: ''
+  definition: Questions about interests and lifestyle.
+  include_rules: '[]'
+  exclude_rules: '[]'
+  aliases: '[]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_f86199e049
+  key: hobbies
+  label_zh: Hobbies
+  label_en: Hobbies
+  level: 2
+  parent_id: TOPIC_L1_70bdff0da4
+  definition: Questions about hobbies.
+  include_rules: '["hobby", "sport", "music", "reading", "game"]'
+  exclude_rules: '[]'
+  aliases: '["hobby", "sport", "music", "reading", "game"]'
+  representative_question_ids: '["CQ_27f86af12d97", "CQ_450fe9ed971e"]'
+  canonical_question_count: 2
+- node_id: TOPIC_L2_384c56be97
+  key: daily_life
+  label_zh: Daily Life
+  label_en: Daily Life
+  level: 2
+  parent_id: TOPIC_L1_70bdff0da4
+  definition: Questions about daily life.
+  include_rules: '["daily", "routine", "weekend", "shopping", "food"]'
+  exclude_rules: '[]'
+  aliases: '["daily", "routine", "weekend", "shopping", "food"]'
+  representative_question_ids: '["CQ_abd1c75a9982", "CQ_bd4b9c8fae06", "CQ_cf8675b32d3a"]'
+  canonical_question_count: 3
+- node_id: TOPIC_L2_0251d55ce3
+  key: health_lifestyle
+  label_zh: Health Lifestyle
+  label_en: Health Lifestyle
+  level: 2
+  parent_id: TOPIC_L1_70bdff0da4
+  definition: Questions about health lifestyle.
+  include_rules: '["health", "exercise", "sleep", "diet"]'
+  exclude_rules: '[]'
+  aliases: '["health", "exercise", "sleep", "diet"]'
+  representative_question_ids: '["CQ_c6afd42358b9", "CQ_e20b2079e581"]'
+  canonical_question_count: 2
+- node_id: TOPIC_L1_ceb98c23b6
+  key: places_city_and_travel
+  label_zh: 城市、地点与旅行
+  label_en: Places City and Travel
+  level: 1
+  parent_id: ''
+  definition: Questions about places city and travel.
+  include_rules: '[]'
+  exclude_rules: '[]'
+  aliases: '[]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_72739d65b6
+  key: hometown_city
+  label_zh: Hometown City
+  label_en: Hometown City
+  level: 2
+  parent_id: TOPIC_L1_ceb98c23b6
+  definition: Questions about hometown city.
+  include_rules: '["hometown", "city", "town", "village"]'
+  exclude_rules: '[]'
+  aliases: '["hometown", "city", "town", "village"]'
+  representative_question_ids: '["CQ_2bc7bee5eaf8", "CQ_f2a86f6aa023", "CQ_fd8d62577469"]'
+  canonical_question_count: 3
+- node_id: TOPIC_L2_260326f774
+  key: travel_places
+  label_zh: Travel Places
+  label_en: Travel Places
+  level: 2
+  parent_id: TOPIC_L1_ceb98c23b6
+  definition: Questions about travel places.
+  include_rules: '["travel", "trip", "holiday", "tourist", "journey"]'
+  exclude_rules: '[]'
+  aliases: '["travel", "trip", "holiday", "tourist", "journey"]'
+  representative_question_ids: '["CQ_b6749cfac662"]'
+  canonical_question_count: 1
+- node_id: TOPIC_L2_df64c8fd09
+  key: public_places
+  label_zh: Public Places
+  label_en: Public Places
+  level: 2
+  parent_id: TOPIC_L1_ceb98c23b6
+  definition: Questions about public places.
+  include_rules: '["park", "museum", "library", "restaurant", "public"]'
+  exclude_rules: '[]'
+  aliases: '["park", "museum", "library", "restaurant", "public"]'
+  representative_question_ids: '["CQ_0e14702d3adb"]'
+  canonical_question_count: 1
+- node_id: TOPIC_L1_7919ed068e
+  key: objects_technology_and_media
+  label_zh: 物品、科技与媒体
+  label_en: Objects Technology and Media
+  level: 1
+  parent_id: ''
+  definition: Questions about objects technology and media.
+  include_rules: '[]'
+  exclude_rules: '[]'
+  aliases: '[]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_30f7a16c51
+  key: technology
+  label_zh: Technology
+  label_en: Technology
+  level: 2
+  parent_id: TOPIC_L1_7919ed068e
+  definition: Questions about technology.
+  include_rules: '["technology", "computer", "phone", "internet", "app", "website"]'
+  exclude_rules: '[]'
+  aliases: '["technology", "computer", "phone", "internet", "app", "website"]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_f0f7f39ec7
+  key: objects
+  label_zh: Objects
+  label_en: Objects
+  level: 2
+  parent_id: TOPIC_L1_7919ed068e
+  definition: Questions about objects.
+  include_rules: '["object", "item", "gift", "clothes", "tool"]'
+  exclude_rules: '[]'
+  aliases: '["object", "item", "gift", "clothes", "tool"]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_bb362a46a4
+  key: media
+  label_zh: Media
+  label_en: Media
+  level: 2
+  parent_id: TOPIC_L1_7919ed068e
+  definition: Questions about media.
+  include_rules: '["book", "film", "movie", "tv", "advertisement", "news"]'
+  exclude_rules: '[]'
+  aliases: '["book", "film", "movie", "tv", "advertisement", "news"]'
+  representative_question_ids: '["CQ_0ec37ef4903a", "CQ_d65fe57b0ce8"]'
+  canonical_question_count: 2
+- node_id: TOPIC_L1_cfddbf9263
+  key: culture_tradition_and_society
+  label_zh: 文化、传统与社会
+  label_en: Culture Tradition and Society
+  level: 1
+  parent_id: ''
+  definition: Questions about culture tradition and society.
+  include_rules: '[]'
+  exclude_rules: '[]'
+  aliases: '[]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_30de47bea6
+  key: culture_tradition
+  label_zh: Culture Tradition
+  label_en: Culture Tradition
+  level: 2
+  parent_id: TOPIC_L1_cfddbf9263
+  definition: Questions about culture tradition.
+  include_rules: '["culture", "tradition", "festival", "history"]'
+  exclude_rules: '[]'
+  aliases: '["culture", "tradition", "festival", "history"]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_22a32cfcc9
+  key: society_values
+  label_zh: Society Values
+  label_en: Society Values
+  level: 2
+  parent_id: TOPIC_L1_cfddbf9263
+  definition: Questions about society values.
+  include_rules: '["society", "rule", "law", "community", "generation"]'
+  exclude_rules: '[]'
+  aliases: '["society", "rule", "law", "community", "generation"]'
+  representative_question_ids: '["CQ_8e6b0f4a3de0"]'
+  canonical_question_count: 1
+- node_id: TOPIC_L1_9e43d99f9d
+  key: nature_environment_and_public_life
+  label_zh: 自然、环境与公共生活
+  label_en: Nature Environment and Public Life
+  level: 1
+  parent_id: ''
+  definition: Questions about nature environment and public life.
+  include_rules: '[]'
+  exclude_rules: '[]'
+  aliases: '[]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0
+- node_id: TOPIC_L2_ef5a96d82b
+  key: nature_environment
+  label_zh: Nature Environment
+  label_en: Nature Environment
+  level: 2
+  parent_id: TOPIC_L1_9e43d99f9d
+  definition: Questions about nature environment.
+  include_rules: '["nature", "animal", "plant", "environment", "pollution"]'
+  exclude_rules: '[]'
+  aliases: '["nature", "animal", "plant", "environment", "pollution"]'
+  representative_question_ids: '["CQ_7bbb6bb1ec7d"]'
+  canonical_question_count: 1
+- node_id: TOPIC_L2_06e9cb6d59
+  key: public_services
+  label_zh: Public Services
+  label_en: Public Services
+  level: 2
+  parent_id: TOPIC_L1_9e43d99f9d
+  definition: Questions about public services.
+  include_rules: '["transport", "service", "government", "hospital"]'
+  exclude_rules: '[]'
+  aliases: '["transport", "service", "government", "hospital"]'
+  representative_question_ids: '[]'
+  canonical_question_count: 0

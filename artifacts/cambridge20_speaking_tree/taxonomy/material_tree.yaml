@@ -1,0 +1,1768 @@
+nodes:
+- material_node_id: MAT_ROOT_d39a47507b
+  material_type: person
+  key: person
+  label_zh: 人物
+  label_en: Person
+  definition: Reusable person material root.
+  parent_id: ''
+  aliases: '[]'
+  required_fields: '[]'
+  optional_fields: '[]'
+  story_or_argument_structure: ''
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: ''
+  review_status: ok
+- material_node_id: MAT_c847b7734a
+  material_type: person
+  key: family_member
+  label_zh: Family Member
+  label_en: Family Member
+  definition: A reusable family member material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_d39a47507b
+  aliases: '["family member"]'
+  required_fields: '["identity_and_relationship", "how_you_know_them", "specific_traits",
+    "specific_interaction", "impact", "evaluation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '["CQ_94905ebd7f0d", "CQ_997a12ed4c66"]'
+  coverage_count: 2
+  part_coverage: '["part_1", "part_3"]'
+  topic_coverage: '["family", "personal_identity"]'
+  reuse_score: 0.0356
+  example_placeholder_zh: 填写一个真实的Family Member素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_e64710653d
+  material_type: person
+  key: friend
+  label_zh: Friend
+  label_en: Friend
+  definition: A reusable friend material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d39a47507b
+  aliases: '["friend"]'
+  required_fields: '["identity_and_relationship", "how_you_know_them", "specific_traits",
+    "specific_interaction", "impact", "evaluation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '["CQ_01fb3195a68e", "CQ_830bfd099cfe", "CQ_8c737f82cffa",
+    "CQ_94905ebd7f0d", "CQ_d18da041ccf5"]'
+  coverage_count: 5
+  part_coverage: '["part_1", "part_3"]'
+  topic_coverage: '["family", "friends", "personal_identity"]'
+  reuse_score: 0.1333
+  example_placeholder_zh: 填写一个真实的Friend素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_23b00ce5bb
+  material_type: person
+  key: teacher
+  label_zh: Teacher
+  label_en: Teacher
+  definition: A reusable teacher material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d39a47507b
+  aliases: '["teacher"]'
+  required_fields: '["identity_and_relationship", "how_you_know_them", "specific_traits",
+    "specific_interaction", "impact", "evaluation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Teacher素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_a80bdf2d92
+  material_type: person
+  key: colleague
+  label_zh: Colleague
+  label_en: Colleague
+  definition: A reusable colleague material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d39a47507b
+  aliases: '["colleague"]'
+  required_fields: '["identity_and_relationship", "how_you_know_them", "specific_traits",
+    "specific_interaction", "impact", "evaluation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Colleague素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_aad866be87
+  material_type: person
+  key: public_figure
+  label_zh: Public Figure
+  label_en: Public Figure
+  definition: A reusable public figure material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_d39a47507b
+  aliases: '["public figure"]'
+  required_fields: '["identity_and_relationship", "how_you_know_them", "specific_traits",
+    "specific_interaction", "impact", "evaluation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Public Figure素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_49de01ccb4
+  material_type: person
+  key: stranger
+  label_zh: Stranger
+  label_en: Stranger
+  definition: A reusable stranger material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d39a47507b
+  aliases: '["stranger"]'
+  required_fields: '["identity_and_relationship", "how_you_know_them", "specific_traits",
+    "specific_interaction", "impact", "evaluation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Stranger素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_ROOT_9da8f1fa7d
+  material_type: place
+  key: place
+  label_zh: 地点
+  label_en: Place
+  definition: Reusable place material root.
+  parent_id: ''
+  aliases: '[]'
+  required_fields: '[]'
+  optional_fields: '[]'
+  story_or_argument_structure: ''
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: ''
+  review_status: ok
+- material_node_id: MAT_90681ba7ba
+  material_type: place
+  key: hometown
+  label_zh: Hometown
+  label_en: Hometown
+  definition: A reusable hometown material slot students can fill with personal details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["hometown"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Hometown素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_8490810599
+  material_type: place
+  key: home
+  label_zh: Home
+  label_en: Home
+  definition: A reusable home material slot students can fill with personal details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["home"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Home素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_9b55623162
+  material_type: place
+  key: school
+  label_zh: School
+  label_en: School
+  definition: A reusable school material slot students can fill with personal details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["school"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的School素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_5eb0950608
+  material_type: place
+  key: workplace
+  label_zh: Workplace
+  label_en: Workplace
+  definition: A reusable workplace material slot students can fill with personal details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["workplace"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Workplace素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_7a703c0f32
+  material_type: place
+  key: city
+  label_zh: City
+  label_en: City
+  definition: A reusable city material slot students can fill with personal details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["city"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的City素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_fea53edff1
+  material_type: place
+  key: countryside
+  label_zh: Countryside
+  label_en: Countryside
+  definition: A reusable countryside material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["countryside"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Countryside素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_51cbe0b6e5
+  material_type: place
+  key: natural_place
+  label_zh: Natural Place
+  label_en: Natural Place
+  definition: A reusable natural place material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["natural place"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Natural Place素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_a204272e9d
+  material_type: place
+  key: travel_place
+  label_zh: Travel Place
+  label_en: Travel Place
+  definition: A reusable travel place material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["travel place"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '["CQ_b6749cfac662"]'
+  coverage_count: 1
+  part_coverage: '["part_1"]'
+  topic_coverage: '["travel_places"]'
+  reuse_score: 0.0107
+  example_placeholder_zh: 填写一个真实的Travel Place素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_9d25d4df62
+  material_type: place
+  key: public_venue
+  label_zh: Public Venue
+  label_en: Public Venue
+  definition: A reusable public venue material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_9da8f1fa7d
+  aliases: '["public venue"]'
+  required_fields: '["place_and_location", "appearance_or_atmosphere", "when_you_went",
+    "activities", "specific_detail", "meaning", "changes"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Public Venue素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_ROOT_1615307cc4
+  material_type: object
+  key: object
+  label_zh: 物品
+  label_en: Object
+  definition: Reusable object material root.
+  parent_id: ''
+  aliases: '[]'
+  required_fields: '[]'
+  optional_fields: '[]'
+  story_or_argument_structure: ''
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: ''
+  review_status: ok
+- material_node_id: MAT_4a3c6883e2
+  material_type: object
+  key: daily_item
+  label_zh: Daily Item
+  label_en: Daily Item
+  definition: A reusable daily item material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_1615307cc4
+  aliases: '["daily item"]'
+  required_fields: '["category_and_source", "appearance_or_function", "when_you_got_it",
+    "use_context", "related_event", "value", "comparison"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Daily Item素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_57d9c229ae
+  material_type: object
+  key: technology
+  label_zh: Technology
+  label_en: Technology
+  definition: A reusable technology material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_1615307cc4
+  aliases: '["technology"]'
+  required_fields: '["category_and_source", "appearance_or_function", "when_you_got_it",
+    "use_context", "related_event", "value", "comparison"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Technology素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_7a7ac19b55
+  material_type: object
+  key: gift
+  label_zh: Gift
+  label_en: Gift
+  definition: A reusable gift material slot students can fill with personal details.
+  parent_id: MAT_ROOT_1615307cc4
+  aliases: '["gift"]'
+  required_fields: '["category_and_source", "appearance_or_function", "when_you_got_it",
+    "use_context", "related_event", "value", "comparison"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Gift素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_8bbfa689cf
+  material_type: object
+  key: old_item
+  label_zh: Old Item
+  label_en: Old Item
+  definition: A reusable old item material slot students can fill with personal details.
+  parent_id: MAT_ROOT_1615307cc4
+  aliases: '["old item"]'
+  required_fields: '["category_and_source", "appearance_or_function", "when_you_got_it",
+    "use_context", "related_event", "value", "comparison"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Old Item素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_58d6f932df
+  material_type: object
+  key: clothing
+  label_zh: Clothing
+  label_en: Clothing
+  definition: A reusable clothing material slot students can fill with personal details.
+  parent_id: MAT_ROOT_1615307cc4
+  aliases: '["clothing"]'
+  required_fields: '["category_and_source", "appearance_or_function", "when_you_got_it",
+    "use_context", "related_event", "value", "comparison"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Clothing素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_fbf597ea8e
+  material_type: object
+  key: tool
+  label_zh: Tool
+  label_en: Tool
+  definition: A reusable tool material slot students can fill with personal details.
+  parent_id: MAT_ROOT_1615307cc4
+  aliases: '["tool"]'
+  required_fields: '["category_and_source", "appearance_or_function", "when_you_got_it",
+    "use_context", "related_event", "value", "comparison"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Tool素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_6700428abf
+  material_type: object
+  key: memorable_purchase
+  label_zh: Memorable Purchase
+  label_en: Memorable Purchase
+  definition: A reusable memorable purchase material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_1615307cc4
+  aliases: '["memorable purchase"]'
+  required_fields: '["category_and_source", "appearance_or_function", "when_you_got_it",
+    "use_context", "related_event", "value", "comparison"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Memorable Purchase素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_ROOT_f96da029a6
+  material_type: experience
+  key: experience
+  label_zh: 经历与事件
+  label_en: Experience
+  definition: Reusable experience material root.
+  parent_id: ''
+  aliases: '[]'
+  required_fields: '[]'
+  optional_fields: '[]'
+  story_or_argument_structure: ''
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '["CQ_49c6424edfb0", "CQ_4cf588336cec", "CQ_62e09825d95b",
+    "CQ_6479d6803d28", "CQ_6a0b2a77b255", "CQ_963780eeca25", "CQ_abd1c75a9982", "CQ_bd4b9c8fae06",
+    "CQ_c0ca8778858b", "CQ_c4d8dee9bffa", "CQ_c6124d4c6e4f", "CQ_e01c9c1925d0", "CQ_ef4332680a31"]'
+  coverage_count: 13
+  part_coverage: '["part_1", "part_2"]'
+  topic_coverage: '["daily_life", "family", "personal_identity", "work"]'
+  reuse_score: 0.4622
+  example_placeholder_zh: ''
+  review_status: ok
+- material_node_id: MAT_c3edf26d18
+  material_type: experience
+  key: success
+  label_zh: Success
+  label_en: Success
+  definition: A reusable success material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["success"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Success素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_4881aae916
+  material_type: experience
+  key: failure
+  label_zh: Failure
+  label_en: Failure
+  definition: A reusable failure material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["failure"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Failure素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_3ca8ca1d9b
+  material_type: experience
+  key: challenge
+  label_zh: Challenge
+  label_en: Challenge
+  definition: A reusable challenge material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["challenge"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Challenge素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_62c00e3b7f
+  material_type: experience
+  key: help
+  label_zh: Help
+  label_en: Help
+  definition: A reusable help material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["help"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Help素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_d95f424c80
+  material_type: experience
+  key: change
+  label_zh: Change
+  label_en: Change
+  definition: A reusable change material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["change"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Change素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_0c0efa1586
+  material_type: experience
+  key: waiting
+  label_zh: Waiting
+  label_en: Waiting
+  definition: A reusable waiting material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["waiting"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Waiting素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_0ee50062cc
+  material_type: experience
+  key: celebration
+  label_zh: Celebration
+  label_en: Celebration
+  definition: A reusable celebration material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["celebration"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Celebration素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_2c0a7c5eee
+  material_type: experience
+  key: learning
+  label_zh: Learning
+  label_en: Learning
+  definition: A reusable learning material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["learning"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Learning素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_943b151d8e
+  material_type: experience
+  key: travel
+  label_zh: Travel
+  label_en: Travel
+  definition: A reusable travel material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["travel"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Travel素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_a3e98f37ac
+  material_type: experience
+  key: problem_solving
+  label_zh: Problem Solving
+  label_en: Problem Solving
+  definition: A reusable problem solving material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_f96da029a6
+  aliases: '["problem solving"]'
+  required_fields: '["background", "goal_or_problem", "key_actions", "turning_point",
+    "result", "feeling", "lesson"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Problem Solving素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_ROOT_0bf4170444
+  material_type: activity
+  key: activity
+  label_zh: 活动与习惯
+  label_en: Activity
+  definition: Reusable activity material root.
+  parent_id: ''
+  aliases: '[]'
+  required_fields: '[]'
+  optional_fields: '[]'
+  story_or_argument_structure: ''
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: ''
+  review_status: ok
+- material_node_id: MAT_160272f050
+  material_type: activity
+  key: study
+  label_zh: Study
+  label_en: Study
+  definition: A reusable study material slot students can fill with personal details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["study"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Study素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_51d5231b0e
+  material_type: activity
+  key: work
+  label_zh: Work
+  label_en: Work
+  definition: A reusable work material slot students can fill with personal details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["work"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Work素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_17219a4bd7
+  material_type: activity
+  key: sport
+  label_zh: Sport
+  label_en: Sport
+  definition: A reusable sport material slot students can fill with personal details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["sport"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Sport素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_6c20061df7
+  material_type: activity
+  key: hobby
+  label_zh: Hobby
+  label_en: Hobby
+  definition: A reusable hobby material slot students can fill with personal details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["hobby"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Hobby素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_78a8a300a0
+  material_type: activity
+  key: social_activity
+  label_zh: Social Activity
+  label_en: Social Activity
+  definition: A reusable social activity material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["social activity"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Social Activity素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_4892b6d3ef
+  material_type: activity
+  key: family_activity
+  label_zh: Family Activity
+  label_en: Family Activity
+  definition: A reusable family activity material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["family activity"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Family Activity素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_2ce61458ae
+  material_type: activity
+  key: activity_travel
+  label_zh: Travel
+  label_en: Travel
+  definition: A reusable travel material slot students can fill with personal details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["travel"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Travel素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_820ff17c3d
+  material_type: activity
+  key: creative_activity
+  label_zh: Creative Activity
+  label_en: Creative Activity
+  definition: A reusable creative activity material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["creative activity"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Creative Activity素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_4830e5c660
+  material_type: activity
+  key: volunteering
+  label_zh: Volunteering
+  label_en: Volunteering
+  definition: A reusable volunteering material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["volunteering"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Volunteering素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_d86616595e
+  material_type: activity
+  key: daily_routine
+  label_zh: Daily Routine
+  label_en: Daily Routine
+  definition: A reusable daily routine material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_0bf4170444
+  aliases: '["daily routine"]'
+  required_fields: '["activity", "reason_started", "time_frequency_companions", "process",
+    "difficulty", "benefit", "future_plan"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Daily Routine素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_ROOT_d311474a98
+  material_type: work_and_media
+  key: work_and_media
+  label_zh: 作品与媒体
+  label_en: Work and Media
+  definition: Reusable work and media material root.
+  parent_id: ''
+  aliases: '[]'
+  required_fields: '[]'
+  optional_fields: '[]'
+  story_or_argument_structure: ''
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: ''
+  review_status: ok
+- material_node_id: MAT_ff84d04783
+  material_type: work_and_media
+  key: book
+  label_zh: Book
+  label_en: Book
+  definition: A reusable book material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["book"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Book素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_41b8b613dd
+  material_type: work_and_media
+  key: film
+  label_zh: Film
+  label_en: Film
+  definition: A reusable film material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["film"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '["CQ_d65fe57b0ce8"]'
+  coverage_count: 1
+  part_coverage: '["part_2"]'
+  topic_coverage: '["media"]'
+  reuse_score: 0.0107
+  example_placeholder_zh: 填写一个真实的Film素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_1973d090f9
+  material_type: work_and_media
+  key: music
+  label_zh: Music
+  label_en: Music
+  definition: A reusable music material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["music"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Music素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_196ea5d28b
+  material_type: work_and_media
+  key: programme
+  label_zh: Programme
+  label_en: Programme
+  definition: A reusable programme material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["programme"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Programme素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_2a1f3432a9
+  material_type: work_and_media
+  key: website
+  label_zh: Website
+  label_en: Website
+  definition: A reusable website material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["website"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Website素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_80aae783db
+  material_type: work_and_media
+  key: app
+  label_zh: App
+  label_en: App
+  definition: A reusable app material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["app"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的App素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_eeecda2a06
+  material_type: work_and_media
+  key: news
+  label_zh: News
+  label_en: News
+  definition: A reusable news material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["news"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的News素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_bb8744c1ce
+  material_type: work_and_media
+  key: advertisement
+  label_zh: Advertisement
+  label_en: Advertisement
+  definition: A reusable advertisement material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["advertisement"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Advertisement素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_5821a17a66
+  material_type: work_and_media
+  key: artwork
+  label_zh: Artwork
+  label_en: Artwork
+  definition: A reusable artwork material slot students can fill with personal details.
+  parent_id: MAT_ROOT_d311474a98
+  aliases: '["artwork"]'
+  required_fields: '["type", "when_and_channel", "core_content", "specific_feature",
+    "evaluation", "impact", "recommendation"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Artwork素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_ROOT_f59cfa0ad4
+  material_type: viewpoint
+  key: viewpoint
+  label_zh: 观点
+  label_en: Viewpoint
+  definition: Reusable viewpoint material root.
+  parent_id: ''
+  aliases: '[]'
+  required_fields: '[]'
+  optional_fields: '[]'
+  story_or_argument_structure: ''
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '["CQ_1e87cef9d23a", "CQ_340feeb2422e", "CQ_7eac0225e532",
+    "CQ_870da51769c3", "CQ_8f7415c67c60", "CQ_9490789a2f53", "CQ_94e5bd111bf8", "CQ_97b6e04bb9cc",
+    "CQ_a28d93f35b7b", "CQ_aadff902d678", "CQ_d24ce9752895", "CQ_d2aa71dfb041", "CQ_dfc1da62300e",
+    "CQ_e23e63478857", "CQ_f16a4d182048"]'
+  coverage_count: 15
+  part_coverage: '["part_3"]'
+  topic_coverage: '["personal_development", "personal_identity", "social_relationships",
+    "work"]'
+  reuse_score: 0.32
+  example_placeholder_zh: ''
+  review_status: ok
+- material_node_id: MAT_c6ed22c327
+  material_type: viewpoint
+  key: education
+  label_zh: Education
+  label_en: Education
+  definition: A reusable education material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["education"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '["CQ_1a5b757a5db3"]'
+  coverage_count: 1
+  part_coverage: '["part_1"]'
+  topic_coverage: '["study"]'
+  reuse_score: 0.0107
+  example_placeholder_zh: 填写一个真实的Education素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_bbdca0611f
+  material_type: viewpoint
+  key: viewpoint_technology
+  label_zh: Technology
+  label_en: Technology
+  definition: A reusable technology material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["technology"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Technology素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_71bed7be30
+  material_type: viewpoint
+  key: environment
+  label_zh: Environment
+  label_en: Environment
+  definition: A reusable environment material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["environment"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Environment素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_256e8eee2d
+  material_type: viewpoint
+  key: viewpoint_work
+  label_zh: Work
+  label_en: Work
+  definition: A reusable work material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["work"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Work素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_c70eb64899
+  material_type: viewpoint
+  key: consumption
+  label_zh: Consumption
+  label_en: Consumption
+  definition: A reusable consumption material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["consumption"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Consumption素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_2f2cc6d62f
+  material_type: viewpoint
+  key: culture
+  label_zh: Culture
+  label_en: Culture
+  definition: A reusable culture material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["culture"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Culture素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_8d1dc14e7a
+  material_type: viewpoint
+  key: public_service
+  label_zh: Public Service
+  label_en: Public Service
+  definition: A reusable public service material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["public service"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Public Service素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_f695777129
+  material_type: viewpoint
+  key: generations
+  label_zh: Generations
+  label_en: Generations
+  definition: A reusable generations material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["generations"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Generations素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_47de8d333c
+  material_type: viewpoint
+  key: community
+  label_zh: Community
+  label_en: Community
+  definition: A reusable community material slot students can fill with personal details.
+  parent_id: MAT_ROOT_f59cfa0ad4
+  aliases: '["community"]'
+  required_fields: '["topic", "stance", "reasons", "evidence", "opposing_view", "limitation",
+    "solution", "future_judgement"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Community素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_ROOT_ddbb698169
+  material_type: language_block
+  key: language_block
+  label_zh: 语言积木
+  label_en: Language Block
+  definition: Reusable language block material root.
+  parent_id: ''
+  aliases: '[]'
+  required_fields: '[]'
+  optional_fields: '[]'
+  story_or_argument_structure: ''
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: ''
+  review_status: ok
+- material_node_id: MAT_2c591f7dd7
+  material_type: language_block
+  key: fact
+  label_zh: Fact
+  label_en: Fact
+  definition: A reusable fact material slot students can fill with personal details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["fact"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Fact素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_e7c6f933ee
+  material_type: language_block
+  key: detail
+  label_zh: Detail
+  label_en: Detail
+  definition: A reusable detail material slot students can fill with personal details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["detail"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Detail素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_8c0010482d
+  material_type: language_block
+  key: action
+  label_zh: Action
+  label_en: Action
+  definition: A reusable action material slot students can fill with personal details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["action"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Action素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_755911fc47
+  material_type: language_block
+  key: emotion
+  label_zh: Emotion
+  label_en: Emotion
+  definition: A reusable emotion material slot students can fill with personal details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["emotion"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Emotion素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_744aa1dbab
+  material_type: language_block
+  key: turning_point
+  label_zh: Turning Point
+  label_en: Turning Point
+  definition: A reusable turning point material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["turning point"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Turning Point素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_e8c8e86978
+  material_type: language_block
+  key: reason
+  label_zh: Reason
+  label_en: Reason
+  definition: A reusable reason material slot students can fill with personal details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["reason"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Reason素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_375eaa42af
+  material_type: language_block
+  key: example
+  label_zh: Example
+  label_en: Example
+  definition: A reusable example material slot students can fill with personal details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["example"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '["CQ_0ec37ef4903a", "CQ_178d5d1066b5", "CQ_63b8e8b0de87",
+    "CQ_830bfd099cfe", "CQ_8c737f82cffa", "CQ_f68e0795c5bd"]'
+  coverage_count: 6
+  part_coverage: '["part_1", "part_3"]'
+  topic_coverage: '["friends", "media", "personal_identity", "work"]'
+  reuse_score: 0.2133
+  example_placeholder_zh: 填写一个真实的Example素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_4b347660b9
+  material_type: language_block
+  key: comparison
+  label_zh: Comparison
+  label_en: Comparison
+  definition: A reusable comparison material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["comparison"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Comparison素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_e803348d7d
+  material_type: language_block
+  key: evaluation
+  label_zh: Evaluation
+  label_en: Evaluation
+  definition: A reusable evaluation material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["evaluation"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Evaluation素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_949b1e028b
+  material_type: language_block
+  key: concession
+  label_zh: Concession
+  label_en: Concession
+  definition: A reusable concession material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["concession"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Concession素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_ab717fe6f0
+  material_type: language_block
+  key: prediction
+  label_zh: Prediction
+  label_en: Prediction
+  definition: A reusable prediction material slot students can fill with personal
+    details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["prediction"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Prediction素材，包含具体时间、地点、细节和感受。
+  review_status: ok
+- material_node_id: MAT_7e5a14cda4
+  material_type: language_block
+  key: solution
+  label_zh: Solution
+  label_en: Solution
+  definition: A reusable solution material slot students can fill with personal details.
+  parent_id: MAT_ROOT_ddbb698169
+  aliases: '["solution"]'
+  required_fields: '["function", "slots", "spoken_expressions", "usable_part", "avoid_mechanical_use"]'
+  optional_fields: '[]'
+  story_or_argument_structure: fill required fields with real personal details; do
+    not memorize a fixed essay
+  usable_parts: '["part_1", "part_2", "part_3"]'
+  recommended_topic_paths: '[]'
+  related_question_ids: '[]'
+  coverage_count: 0
+  part_coverage: '[]'
+  topic_coverage: '[]'
+  reuse_score: 0.0
+  example_placeholder_zh: 填写一个真实的Solution素材，包含具体时间、地点、细节和感受。
+  review_status: ok

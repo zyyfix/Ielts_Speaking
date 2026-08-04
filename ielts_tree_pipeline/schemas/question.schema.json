@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["question_variant_id", "canonical_question_id", "source_file_id", "part", "raw_prompt", "normalized_prompt", "extraction_status"],
+  "properties": {
+    "question_variant_id": {"type": "string"},
+    "canonical_question_id": {"type": "string"},
+    "source_file_id": {"type": "string"},
+    "part": {"type": "string"},
+    "raw_prompt": {"type": "string"},
+    "normalized_prompt": {"type": "string"},
+    "extraction_status": {"type": "string"}
+  }
+}

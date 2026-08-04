@@ -1,0 +1,46 @@
+Test 2
+Sun's distance to 1 part in 500, But there was a problem: transits of Venus, unlike those
+of Mercury, are rare, occurring in pairs roughly eight years apart every hundred or so
+years, Nevertheless, he accurately predicted that Venus would cross the face of the Sun
+in both 1761 and 1769 - though he didn't survive to see either.
+
+D Inspired by Halley's suggestion of a way to pin down the scale of the Solar System,
+teams of British and French astronomers set out on expeditions to places as diverse as,
+India and Siberia, But things werent helped by Britain and France being at war. The
+person who deserves most sympathy is the French astronomer Guillaume Le Gentil.
+He was thwarted by the fact that the British were besieging his observation site at
+Pondicherry in India. Fleeing on a French warship crossing the Indian Ocean, Le Gentil
+saw a wonderful transit - but the ship's pitching and rolling ruled out any attempt at
+making accurate observations. Undaunted, he remained south of the equator, keeping
+himself busy by studying the islands of Mauritius and Madagascar before setting off
+to observe the next transit in the Philippines. Ironically after travelling nearly 50,000
+kilometres, his view was clouded out at the last moment, a very dispiriting experience.
+
+E While the early transit timings were as precise as instruments would allow, the
+‘measurements were dogged by the ‘black drop’ effect. When Venus begins to cross the
+Sun’ disc, it looks smeared not circular ~ which makes it difficult to establish timings.
+‘This is due to diffraction of light. The second problem is that Venus exhibits a halo of
+light when it is seen just outside the Sun's disc. While this showed astronomers that
+Venus was surrounded by a thick layer of gases refracting sunlight around it, both
+effects made it impossible to obtain accurate timings.
+
+F But astronomers laboured hard to analyse the results of these expeditions to observe
+Venus transits, Johann Franz Encke, Director of the Berlin Observatory, finally
+determined a value for the AU based on all these parallax measurements:
+
+153,340,000 km. Reasonably accurate for the time, that is quite close to today’s value of
+149,597,870 km, determined by radar, which has now superseded transits and all other
+‘methods in accuracy. The AU is a cosmic measuring rod, and the basis of how we scale
+the Universe today. The parallax principle can be extended to measure the distances to
+
+the stars, If we look at a star in January ~ when Earth is at one point in its orbit - it will
+seem to be in a different position from where it appears six months later. Knowing the
+
+width of Earth’s orbit, the parallax shift lets astronomers calculate the distance.
+
+G _ June 2004's transit of Venus was thus more of an astronomical spectacle than a
+scientifically important event. But such transits have paved the way for what might
+prove to be one of the most vital breakthroughs in the cosmos - detecting Earth-sized
+planets orbiting other stars.
+
+46

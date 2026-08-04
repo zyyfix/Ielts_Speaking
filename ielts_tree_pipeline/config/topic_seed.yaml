@@ -1,0 +1,54 @@
+topics:
+  self_and_growth:
+    label_zh: 自我与成长
+    label_en: Self and Growth
+    children:
+      personal_identity: [name, personality, habit, memory, childhood]
+      personal_development: [change, goal, success, challenge, skill]
+  family_and_relationships:
+    label_zh: 家庭与关系
+    label_en: Family and Relationships
+    children:
+      family: [family, parent, child, relative, home]
+      friends: [friend, friendship, classmate, colleague]
+      social_relationships: [people, person, stranger, neighbour]
+  education_and_work:
+    label_zh: 学习与工作
+    label_en: Education and Work
+    children:
+      study: [study, school, university, subject, exam]
+      work: [work, job, career, company, office]
+      skills_learning: [learn, teacher, training, course]
+  interests_and_lifestyle:
+    label_zh: 兴趣与生活方式
+    label_en: Interests and Lifestyle
+    children:
+      hobbies: [hobby, sport, music, reading, game]
+      daily_life: [daily, routine, weekend, shopping, food]
+      health_lifestyle: [health, exercise, sleep, diet]
+  places_city_and_travel:
+    label_zh: 城市、地点与旅行
+    label_en: Places City and Travel
+    children:
+      hometown_city: [hometown, city, town, village]
+      travel_places: [travel, trip, holiday, tourist, journey]
+      public_places: [park, museum, library, restaurant, public]
+  objects_technology_and_media:
+    label_zh: 物品、科技与媒体
+    label_en: Objects Technology and Media
+    children:
+      technology: [technology, computer, phone, internet, app, website]
+      objects: [object, item, gift, clothes, tool]
+      media: [book, film, movie, tv, advertisement, news]
+  culture_tradition_and_society:
+    label_zh: 文化、传统与社会
+    label_en: Culture Tradition and Society
+    children:
+      culture_tradition: [culture, tradition, festival, history]
+      society_values: [society, rule, law, community, generation]
+  nature_environment_and_public_life:
+    label_zh: 自然、环境与公共生活
+    label_en: Nature Environment and Public Life
+    children:
+      nature_environment: [nature, animal, plant, environment, pollution]
+      public_services: [transport, service, government, hospital]

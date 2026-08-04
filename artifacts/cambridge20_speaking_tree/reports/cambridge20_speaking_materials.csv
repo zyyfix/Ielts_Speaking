@@ -1,0 +1,19 @@
+material_id,type,reusable_material,best_fit,prepare_fields
+C20_M01,work_and_media,A film or play worth seeing again with friends,Part 2 film/play; theatres; actors,title/type; first seen; friends to invite; memorable scene; public comments; group-viewing reason
+C20_M02,experience,Changing a plan,Part 2 changed plan; plans with friends; future planning,original plan; reason for change; new plan; people affected; result; feeling; lesson
+C20_M03,experience,A satisfying piece of work or study,Part 2 work/study; job satisfaction; ambitions,background; goal; difficulty; help; result; satisfaction reason
+C20_M04,work_and_media,A news story discussed for a long time,Part 2 news discussion; news; discussion programmes,topic; source; discussion partner; opinions; duration reason; final view
+C20_M05,activity,Walking routine,Part 1 walking,daily route; frequency; school contrast; nearby place; walking holiday view
+C20_M06,object,Favourite fruit / food habit,Part 1 fruit,favourite; disliked fruit; cooked dish; buying place
+C20_M07,place,Museum visit,Part 1 museums,childhood memory; nearby museum; solo/friends; travel museum habit
+C20_M08,person,Personal qualities and leadership,Part 1 personal qualities,traits; parent comparison; friend quality; leadership example
+C20_M09,viewpoint,Theatre audience and performing arts,Part 3 theatres; actors,popularity; ticket access; young audiences; actor motivation; drawbacks
+C20_M10,viewpoint,Planning with friends and family,Part 3 plans,shared plans; friends vs family advice; copying friends; independence
+C20_M11,viewpoint,Career planning and work experience,Part 3 career,course-career link; internships; career change; transferable skills
+C20_M12,viewpoint,Life satisfaction and ambition,Part 3 satisfaction,dissatisfaction; ambition; satisfying life components
+C20_M13,viewpoint,Job satisfaction,Part 3 jobs,salary; colleagues; job changes; meaning; autonomy
+C20_M14,viewpoint,News consumption,Part 3 news,channels; local/national; international; reliability
+C20_M15,viewpoint,Public discussion programmes,Part 3 discussion programmes,popularity; participants; influence; moderation
+C20_M16,language_block,Opinion balancing,Part 3 abstract discussion,depends-on framing; contrast; practical judgement
+C20_M17,language_block,Story turning point,Part 2 narratives,at first; problem; turning point; ending
+C20_M18,language_block,Specific detail expansion,Part 1/2,time; place; people; sensory detail; example; feeling

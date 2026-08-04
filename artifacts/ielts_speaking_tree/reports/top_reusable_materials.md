@@ -1,0 +1,32 @@
+# Top Reusable Materials
+
+- `example`: covers 11 questions, parts=["part_1", "part_2", "part_3", "unknown"], topics=["friends", "media", "personal_identity", "work"], reuse_score=0.1725.
+- `friend`: covers 5 questions, parts=["part_1", "part_3"], topics=["family", "friends", "personal_identity"], reuse_score=0.0294.
+- `education`: covers 3 questions, parts=["part_1", "part_3"], topics=["study"], reuse_score=0.0118.
+- `travel_place`: covers 3 questions, parts=["part_1", "part_3"], topics=["study", "travel_places"], reuse_score=0.0118.
+- `book`: covers 3 questions, parts=["part_3"], topics=["hobbies", "hometown_city"], reuse_score=0.0071.
+- `family_member`: covers 2 questions, parts=["part_1", "part_3"], topics=["family", "personal_identity"], reuse_score=0.0078.
+- `environment`: covers 1 questions, parts=["part_3"], topics=["nature_environment"], reuse_score=0.0024.
+- `film`: covers 1 questions, parts=["part_2"], topics=["media"], reuse_score=0.0024.
+- `technology`: covers 1 questions, parts=["part_1"], topics=["personal_identity"], reuse_score=0.0024.
+- `action`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `activity_travel`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `advertisement`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `app`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `artwork`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `celebration`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `challenge`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `change`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `city`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `clothing`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `colleague`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `community`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `comparison`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `concession`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `consumption`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `countryside`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `creative_activity`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `culture`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `daily_item`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `daily_routine`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.
+- `detail`: covers 0 questions, parts=[], topics=[], reuse_score=0.0.

@@ -1,0 +1,33 @@
+materials:
+  person:
+    label_zh: 人物
+    label_en: Person
+    children: [family_member, friend, teacher, colleague, public_figure, stranger]
+  place:
+    label_zh: 地点
+    label_en: Place
+    children: [hometown, home, school, workplace, city, countryside, natural_place, travel_place, public_venue]
+  object:
+    label_zh: 物品
+    label_en: Object
+    children: [daily_item, technology, gift, old_item, clothing, tool, memorable_purchase]
+  experience:
+    label_zh: 经历与事件
+    label_en: Experience
+    children: [success, failure, challenge, help, change, waiting, celebration, learning, travel, problem_solving]
+  activity:
+    label_zh: 活动与习惯
+    label_en: Activity
+    children: [study, work, sport, hobby, social_activity, family_activity, travel, creative_activity, volunteering, daily_routine]
+  work_and_media:
+    label_zh: 作品与媒体
+    label_en: Work and Media
+    children: [book, film, music, programme, website, app, news, advertisement, artwork]
+  viewpoint:
+    label_zh: 观点
+    label_en: Viewpoint
+    children: [education, technology, environment, work, consumption, culture, public_service, generations, community]
+  language_block:
+    label_zh: 语言积木
+    label_en: Language Block
+    children: [fact, detail, action, emotion, turning_point, reason, example, comparison, evaluation, concession, prediction, solution]

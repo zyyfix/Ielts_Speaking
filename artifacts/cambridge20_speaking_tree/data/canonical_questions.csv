@@ -1,0 +1,42 @@
+﻿canonical_question_id,canonical_prompt,part,primary_topic_l1,primary_topic_l2,primary_topic_l3,intent_tags_json,material_slot_ids_json,classification_confidence,review_status
+CQ_01fb3195a68e,What kinds of plans do friends make together?,part_3,self_and_growth,personal_identity,,"[""describe""]",[],0.25,needs_review
+CQ_0ec37ef4903a,How important is it to know about international news?,part_3,objects_technology_and_media,media,,"[""evaluate""]",[],0.65,ok
+CQ_178d5d1066b5,Can you think of any disadvantages of working as an actor?,part_3,self_and_growth,personal_identity,,"[""evaluate""]",[],0.25,needs_review
+CQ_1a5b757a5db3,Did you walk more when you were at school than now?,part_1,education_and_work,study,,"[""identify""]",[],0.65,ok
+CQ_1e87cef9d23a,How easy is it to get tickets to the theatre?,part_3,self_and_growth,personal_identity,,"[""describe""]",[],0.25,needs_review
+CQ_340feeb2422e,What do you think attracts people to working as an actor?,part_3,family_and_relationships,social_relationships,,"[""describe""]",[],0.65,ok
+CQ_49c6424edfb0,Describe a time when you had a long discussion,part_2,self_and_growth,personal_identity,,"[""describe"", ""identify""]",[],0.25,needs_review
+CQ_4cf588336cec,Do you think you have the personal qualities to be a good/successful leader?,part_1,self_and_growth,personal_identity,,"[""evaluate""]",[],0.25,needs_review
+CQ_62e09825d95b,Did you enjoy going to museums when you were a child?,part_1,family_and_relationships,family,,"[""identify""]",[],0.65,ok
+CQ_63b8e8b0de87,What do you believe the most important components are of a satisfying life?,part_3,self_and_growth,personal_identity,,"[""evaluate""]",[],0.25,needs_review
+CQ_6479d6803d28,Are there any kinds of fruit that you don't like eating?,part_1,self_and_growth,personal_identity,,"[""express_preference""]",[],0.25,needs_review
+CQ_6a0b2a77b255,Are there any interesting museums near where you live now?,part_1,self_and_growth,personal_identity,,"[""identify""]",[],0.25,needs_review
+CQ_7eac0225e532,How do most people find out about the news in your country?,part_3,family_and_relationships,social_relationships,,"[""describe""]",[],0.65,ok
+CQ_830bfd099cfe,"When making plans for the future, is it important not to copy friends?",part_3,self_and_growth,personal_identity,,"[""identify"", ""evaluate"", ""predict""]",[],0.25,needs_review
+CQ_870da51769c3,What are some aspects of people's lives that they can often be dissatisfied with?,part_3,family_and_relationships,social_relationships,,"[""describe""]",[],0.65,ok
+CQ_8c737f82cffa,What personal qualities are important to you in a friend?,part_1,family_and_relationships,friends,,"[""evaluate""]",[],0.65,ok
+CQ_8f7415c67c60,Do you think theatres need to do more to attract younger audiences?,part_3,self_and_growth,personal_identity,,"[""describe""]",[],0.25,needs_review
+CQ_94905ebd7f0d,Do you think it's better to discuss future plans with friends or with family?,part_3,family_and_relationships,family,,"[""predict""]",[],0.65,ok
+CQ_9490789a2f53,What kinds of people want to take part in discussion programmes?,part_3,family_and_relationships,social_relationships,,"[""describe""]",[],0.65,ok
+CQ_94e5bd111bf8,What are the most popular kinds of plays or shows at theatres in your country?,part_3,self_and_growth,personal_identity,,"[""describe""]",[],0.25,needs_review
+CQ_963780eeca25,Where's the best place to buy fruit where you live?,part_1,self_and_growth,personal_identity,,"[""identify""]",[],0.25,needs_review
+CQ_97b6e04bb9cc,Would you say that having ambitions in life is always a positive thing?,part_3,self_and_growth,personal_identity,,"[""describe""]",[],0.25,needs_review
+CQ_997a12ed4c66,Do you have the same personal qualities as your parents?,part_1,self_and_growth,personal_identity,,"[""describe""]",[],0.25,needs_review
+CQ_a28d93f35b7b,Are people more interested in local news than national news?,part_3,family_and_relationships,social_relationships,,"[""describe""]",[],0.65,ok
+CQ_aadff902d678,lead directly to a career?,part_3,education_and_work,work,,"[""describe""]",[],0.65,ok
+CQ_abd1c75a9982,Do you like eating cooked food that has fruit in it?,part_1,interests_and_lifestyle,daily_life,,"[""express_preference""]",[],0.65,ok
+CQ_b6749cfac662,Would you ever like to go on a walking holiday?,part_1,places_city_and_travel,travel_places,,"[""express_preference""]",[],0.65,ok
+CQ_bd4b9c8fae06,How much walking do you do in your daily life?,part_1,interests_and_lifestyle,daily_life,,"[""describe""]",[],0.65,ok
+CQ_c0ca8778858b,Describe a time when you changed a plan you,part_2,self_and_growth,personal_identity,,"[""describe"", ""identify"", ""describe_change""]",[],0.25,needs_review
+CQ_c4d8dee9bffa,Describe a piece of work you did for your job or,part_2,education_and_work,work,,"[""describe""]",[],0.8500000000000001,ok
+CQ_c6124d4c6e4f,What's your favourite fruit?,part_1,self_and_growth,personal_identity,,"[""express_preference""]",[],0.25,needs_review
+CQ_d18da041ccf5,Do you think it is best to go to museums by yourself or with friends?,part_1,self_and_growth,personal_identity,,"[""describe""]",[],0.25,needs_review
+CQ_d24ce9752895,Do you think people need to change jobs regularly if they want to stay satisfied at work?,part_3,self_and_growth,personal_development,,"[""describe_change""]",[],0.65,ok
+CQ_d2aa71dfb041,Do discussion programmes influence people in a good or bad way?,part_3,family_and_relationships,social_relationships,,"[""evaluate"", ""analyze_impact""]",[],0.65,ok
+CQ_d65fe57b0ce8,Describe a play or a film you have seen that you,part_2,objects_technology_and_media,media,,"[""describe""]",[],0.65,ok
+CQ_dfc1da62300e,What makes a job more satisfying: a high salary or having good colleagues?,part_3,education_and_work,work,,"[""evaluate""]",[],0.65,ok
+CQ_e01c9c1925d0,What places are there to go for a walk near where you live?,part_1,self_and_growth,personal_identity,,"[""identify""]",[],0.25,needs_review
+CQ_e23e63478857,Is it possible to find job satisfaction in all types of work?,part_3,education_and_work,work,,"[""describe""]",[],0.8500000000000001,ok
+CQ_ef4332680a31,What do you think your best personal qualities are?,part_1,self_and_growth,personal_identity,,"[""describe""]",[],0.25,needs_review
+CQ_f16a4d182048,How easy do you think it is for people to change from one career to another?,part_3,self_and_growth,personal_development,,"[""describe_change""]",[],0.65,ok
+CQ_f68e0795c5bd,Why is it a good idea to get some work experience before deciding on a future career?,part_3,education_and_work,work,,"[""explain_reason"", ""evaluate"", ""predict""]",[],0.8500000000000001,ok

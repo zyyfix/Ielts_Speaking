@@ -1,0 +1,18 @@
+seed_intents:
+  - describe
+  - identify
+  - choose
+  - explain_reason
+  - give_example
+  - narrate
+  - compare
+  - evaluate
+  - express_preference
+  - describe_change
+  - analyze_cause
+  - analyze_impact
+  - weigh_pros_cons
+  - predict
+  - propose_solution
+  - assign_responsibility
+  - hypothesize

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["material_node_id", "material_type", "key", "coverage_count", "reuse_score"],
+  "properties": {
+    "material_node_id": {"type": "string"},
+    "material_type": {"type": "string"},
+    "key": {"type": "string"},
+    "coverage_count": {"type": "integer"},
+    "reuse_score": {"type": "number"}
+  }
+}

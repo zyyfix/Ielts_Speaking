@@ -1,0 +1,18 @@
+input_dir: ./data/raw/ielts_speaking_10y
+output_dir: ./artifacts/ielts_speaking_tree
+rights_status: unknown_internal_only
+supported_extensions:
+  - .pdf
+  - .txt
+  - .md
+  - .csv
+  - .json
+  - .docx
+  - .xlsx
+  - .xls
+dedupe:
+  exact_threshold: 1.0
+  paraphrase_threshold: 0.92
+  review_threshold: 0.78
+classification:
+  low_confidence_threshold: 0.45
